@@ -1,4 +1,4 @@
-# Dynamic Portfolio Dashboard
+# Dynamic Stock Portfolio Dashboard
 
 A modern, real-time portfolio management dashboard built with Next.js, TypeScript, and Tailwind CSS. Track your investments with live market data, sector analysis, and comprehensive performance metrics.
 
@@ -51,8 +51,8 @@ A modern, real-time portfolio management dashboard built with Next.js, TypeScrip
 1. **Clone or download the project**
    \`\`\`bash
    # If using GitHub integration
-   git clone <your-repo-url>
-   cd portfolio-dashboard
+   git clone <https://github.com/ganeshm04/Stock_portfolio>
+   cd stock-dashboard
    
 
 
